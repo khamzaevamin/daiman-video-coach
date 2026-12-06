@@ -15,3 +15,5 @@
 ```
 
 [Скачать коуча одним файлом](https://github.com/khamzaevamin/daiman-video-coach/raw/refs/heads/main/DAIMAN-Video-Coach.txt?download=1)
+
+Площадки для генерации — [SYNTX.AI](https://syntx.ai/tools/video-generation) и [Higgsfield AI](https://higgsfield.ai/).
